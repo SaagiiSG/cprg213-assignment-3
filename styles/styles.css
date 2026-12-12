@@ -27,8 +27,6 @@ body {
     display: flex;
 }
 
- 
-
 /************* site-wide text styling *************/
 
 /* TO DO:
@@ -77,18 +75,12 @@ h2 {
 
 a {
     text-decoration: none;
-    color: black;  
+    color: black;
 }
 
 main a:hover, footer  a:hover {
     text-decoration: underline;
 }
-
-
-
-
-
-
 /************* header/footer styling *************/
 
 /* TO DO:
@@ -124,10 +116,6 @@ footer {
     align-items: center;
     justify-content: center;
 }
-
-
-
-
 /************* index page *************/
 
 /* TO-DO: 
@@ -160,8 +148,6 @@ footer {
     width: 250px;
     margin-left: 150px;
 }
-
-
 /************* bookings page *************/
 
 /* TO-DO:
@@ -215,15 +201,6 @@ footer {
 .clicked {
     background-color: #E5AF42;
 }
-
-
-
-
-
-
-
-
-
 /************* contact page *************/
 /* TO DO:
     - the main section of the .contact page will be 420px tall, and centered.
